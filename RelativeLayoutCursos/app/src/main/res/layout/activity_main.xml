@@ -1,0 +1,125 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="16dp"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/text_view_nome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Olá Luísa Silva"
+        android:layout_marginTop="16dp"
+       />
+
+    <TextView
+        android:id="@+id/text_view_cursos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="O que vamos aprender hoje?"
+        android:textSize="19sp"
+        android:layout_below="@id/text_view_nome"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"/>
+
+    <View
+        android:id="@+id/view_center"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_centerHorizontal="true"/>
+
+    <ImageView
+        android:id="@+id/image_developmentent"
+        android:layout_width="120dp"
+        android:layout_height="160dp"
+        android:layout_below="@id/text_view_cursos"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginEnd="0dp"
+        android:layout_toStartOf="@id/view_center"
+        android:src="@drawable/image_development" />
+
+    <ImageView
+        android:id="@+id/image_design"
+        android:layout_width="120dp"
+        android:layout_height="160dp"
+        android:layout_below="@id/text_view_cursos"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="-1dp"
+        android:layout_toEndOf="@id/view_center"
+        android:src="@drawable/image_design" />
+
+    <ImageView
+        android:id="@+id/image_ai"
+        android:layout_width="120dp"
+        android:layout_height="160dp"
+        android:layout_below="@id/image_developmentent"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="-192dp"
+        android:layout_marginTop="42dp"
+        android:layout_marginEnd="191dp"
+        android:layout_toEndOf="@id/view_center"
+        android:src="@drawable/image_ai" />
+
+    <ImageView
+        android:id="@+id/image_explore"
+        android:layout_width="120dp"
+        android:layout_height="160dp"
+        android:layout_below="@id/image_design"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="-1dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="0dp"
+        android:layout_toEndOf="@id/view_center"
+        android:src="@drawable/image_explore" />
+
+    <TextView
+        android:id="@+id/text_view_cursos_populares"
+        android:layout_margin="16dp"
+        android:layout_below="@+id/image_ai"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cursos populares"/>
+
+    <TextView
+        android:id="@+id/text_view_todos"
+        android:layout_margin="16dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/image_explore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ver todos"/>
+
+    <View
+        android:id="@+id/view_background"
+        android:layout_margin="16dp"
+        android:layout_below="@+id/text_view_cursos_populares"
+        android:layout_width="match_parent"
+        android:background="@drawable/image_background"
+        android:layout_height="50dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_marginStart="20dp"
+        android:gravity="center"
+        android:layout_alignTop="@+id/view_background"
+        android:layout_alignBottom="@+id/view_background"
+        android:text="Desenvolvimento Android"
+        android:layout_height="wrap_content"/>
+
+    <ImageView
+        android:tint="#FAF7F7"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_android_black_24dp"
+        android:layout_marginEnd="32dp"
+        android:layout_alignTop="@+id/view_background"
+        android:layout_alignBottom="@+id/view_background"
+        android:layout_alignParentEnd="true"/>
